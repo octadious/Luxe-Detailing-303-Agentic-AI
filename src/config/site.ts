@@ -18,22 +18,24 @@ export type NavItem = {
 };
 
 /**
- * Primary navigation. Service/Ceramic Coating/Gallery currently point to
- * in-page sections on the homepage shell; Contact is a real route.
+ * Primary navigation. Service/Ceramic Coating/Gallery point to in-page
+ * sections on the homepage shell; Estimate and Contact are real routes.
  */
 export const primaryNav: NavItem[] = [
   { label: "Services", href: "#services" },
   { label: "Ceramic Coating", href: "#ceramic-coating" },
   { label: "Gallery", href: "#gallery" },
+  { label: "Get an Estimate", href: "/estimate" },
   { label: "Contact", href: "/contact" },
 ];
 
 /**
  * Decided CTA copy (docs/design-brief.md, "Decisions locked for v1").
- * Both currently route to the estimate/contact flow — "Book a Detail"
- * is CTA copy only until a real booking system exists.
+ * Primary now routes to the real estimate configurator; "Book a Detail"
+ * is CTA copy only until a real booking system exists, so it still
+ * routes to the contact page.
  */
 export const cta = {
-  primary: { label: "Get Your Instant Estimate", href: "/contact" },
+  primary: { label: "Get Your Instant Estimate", href: "/estimate" },
   secondary: { label: "Book a Detail", href: "/contact" },
 } as const;

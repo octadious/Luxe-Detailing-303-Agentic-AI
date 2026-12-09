@@ -21,7 +21,7 @@ type ButtonAsButton = BaseProps & {
 type ButtonProps = ButtonAsLink | ButtonAsButton;
 
 const baseStyles =
-  "inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-sm px-6 py-3 text-small font-medium tracking-wide transition-colors duration-150 ease-standard";
+  "inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-sm px-6 py-3 text-small font-medium tracking-wide transition-colors duration-150 ease-standard disabled:pointer-events-none disabled:opacity-40";
 
 const variantStyles: Record<Variant, string> = {
   primary: "bg-accent text-accent-foreground hover:bg-accent/90",
