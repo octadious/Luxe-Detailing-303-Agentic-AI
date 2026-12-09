@@ -1,6 +1,6 @@
 import { Container } from "@/components/layout/container";
 import { Button } from "@/components/ui/button";
-import { PlaceholderMedia } from "@/components/ui/placeholder-media";
+import { ZoomMedia } from "@/components/ui/zoom-media";
 import { cta } from "@/config/site";
 
 export function Hero() {
@@ -27,7 +27,7 @@ export function Hero() {
             </Button>
           </div>
         </div>
-        <PlaceholderMedia
+        <ZoomMedia
           label="Cinematic hero photography/video — added once real or approved assets are available"
           variant="panel"
           aspect="video"

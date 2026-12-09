@@ -1,6 +1,6 @@
 import { Container } from "@/components/layout/container";
-import { PlaceholderMedia } from "@/components/ui/placeholder-media";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { ZoomMedia } from "@/components/ui/zoom-media";
 
 const tiles = ["Before / After", "Process", "Exterior", "Interior", "Ceramic Finish", "Recent Work"];
 
@@ -15,7 +15,7 @@ export function VisualProof() {
         />
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {tiles.map((tile) => (
-            <PlaceholderMedia key={tile} label={tile} aspect="square" />
+            <ZoomMedia key={tile} label={tile} aspect="square" variant="outline" />
           ))}
         </div>
       </Container>
